@@ -8,3 +8,5 @@ __pycache__/
 weidu.exe
 setup-*.exe
 weidu_external/
+dist/
+
